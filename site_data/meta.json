@@ -1498,20 +1498,20 @@
       ]
     },
     "live": {
-      "n": 10,
+      "n": 20,
       "n_excluded": 0,
       "model": {
-        "log_loss": 1.084,
-        "brier": 0.6638,
-        "accuracy": 0.5
+        "log_loss": 1.1004,
+        "brier": 0.6732,
+        "accuracy": 0.45
       },
       "market": {
-        "log_loss": 1.1556,
-        "brier": 0.715,
-        "accuracy": 0.5
+        "log_loss": 1.1491,
+        "brier": 0.7067,
+        "accuracy": 0.45
       }
     }
   },
-  "data_through": "2026-11-23",
-  "last_updated": "2026-11-24T03:44:20Z"
+  "data_through": "2026-11-29",
+  "last_updated": "2026-11-30T18:03:15Z"
 }
