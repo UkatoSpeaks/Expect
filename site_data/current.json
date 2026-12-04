@@ -18,10 +18,10 @@
       "elo_gap": -4.8,
       "dc_exp_goals_home": 1.85,
       "dc_exp_goals_away": 1.5,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "result": "H"
     },
     {
       "match_id": "26-27-prem-chelsea-vs-crystal-palace",
@@ -37,10 +37,10 @@
       "elo_gap": 100.0,
       "dc_exp_goals_home": 2.05,
       "dc_exp_goals_away": 1.17,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "result": "H"
     },
     {
       "match_id": "26-27-prem-hull-city-vs-nottingham-forest",
@@ -56,10 +56,10 @@
       "elo_gap": -69.6,
       "dc_exp_goals_home": 1.32,
       "dc_exp_goals_away": 1.0,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D"
     },
     {
       "match_id": "26-27-prem-liverpool-vs-sunderland",
@@ -75,10 +75,10 @@
       "elo_gap": 253.3,
       "dc_exp_goals_home": 1.91,
       "dc_exp_goals_away": 0.78,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "result": "H"
     },
     {
       "match_id": "26-27-prem-manchester-city-vs-leeds-united",
@@ -94,10 +94,10 @@
       "elo_gap": 211.0,
       "dc_exp_goals_home": 1.98,
       "dc_exp_goals_away": 0.93,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 0,
+      "result": "H"
     },
     {
       "match_id": "26-27-prem-aston-villa-vs-everton",
@@ -113,10 +113,10 @@
       "elo_gap": 58.7,
       "dc_exp_goals_home": 1.5,
       "dc_exp_goals_away": 1.02,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "result": "H"
     },
     {
       "match_id": "26-27-prem-afc-bournemouth-vs-brighton-hove-albion",
@@ -132,10 +132,10 @@
       "elo_gap": 20.0,
       "dc_exp_goals_home": 1.45,
       "dc_exp_goals_away": 1.4,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 0,
+      "away_goals": 0,
+      "result": "D"
     },
     {
       "match_id": "26-27-prem-brentford-vs-arsenal",
@@ -151,10 +151,10 @@
       "elo_gap": -181.8,
       "dc_exp_goals_home": 1.06,
       "dc_exp_goals_away": 1.53,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D"
     },
     {
       "match_id": "26-27-prem-newcastle-united-vs-manchester-united",
@@ -170,10 +170,10 @@
       "elo_gap": -1.2,
       "dc_exp_goals_home": 1.86,
       "dc_exp_goals_away": 1.35,
-      "status": "upcoming",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null
+      "status": "finished",
+      "home_goals": 2,
+      "away_goals": 1,
+      "result": "H"
     },
     {
       "match_id": "26-27-prem-tottenham-hotspur-vs-fulham",
