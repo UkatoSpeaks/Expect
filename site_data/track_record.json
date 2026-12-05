@@ -1,17 +1,17 @@
 {
   "counted_rule": "predicted before kick-off and closing market odds available",
   "totals": {
-    "n": 29,
+    "n": 30,
     "n_excluded": 0,
     "model": {
-      "log_loss": 1.0205,
-      "brier": 0.6131,
-      "accuracy": 0.5172
+      "log_loss": 1.0323,
+      "brier": 0.6214,
+      "accuracy": 0.5
     },
     "market": {
-      "log_loss": 1.0619,
-      "brier": 0.6436,
-      "accuracy": 0.5172
+      "log_loss": 1.07,
+      "brier": 0.65,
+      "accuracy": 0.5
     }
   },
   "by_gameweek": [
@@ -48,16 +48,16 @@
     {
       "season": "2026/27",
       "gameweek": 13,
-      "n": 9,
+      "n": 10,
       "model": {
-        "log_loss": 0.8432,
-        "brier": 0.4797,
-        "accuracy": 0.6667
+        "log_loss": 0.8961,
+        "brier": 0.5178,
+        "accuracy": 0.6
       },
       "market": {
-        "log_loss": 0.8682,
-        "brier": 0.5034,
-        "accuracy": 0.6667
+        "log_loss": 0.9119,
+        "brier": 0.5365,
+        "accuracy": 0.6
       }
     }
   ],
@@ -1364,6 +1364,51 @@
           "log_loss": 1.0619,
           "brier": 0.6436,
           "accuracy": 0.5172
+        }
+      }
+    },
+    {
+      "season": "2026/27",
+      "gameweek": 13,
+      "match_id": "26-27-prem-tottenham-hotspur-vs-fulham",
+      "kickoff_utc": "2026-12-03T20:00:00Z",
+      "date_played": "2026-12-03",
+      "home_team": "Tottenham",
+      "away_team": "Fulham",
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "model": {
+        "p_home": 0.4844,
+        "p_draw": 0.2535,
+        "p_away": 0.2621,
+        "log_loss": 1.3724,
+        "brier": 0.8606,
+        "correct": false
+      },
+      "market": {
+        "p_home": 0.5017,
+        "p_draw": 0.271,
+        "p_away": 0.2273,
+        "log_loss": 1.3055,
+        "brier": 0.8347,
+        "correct": false
+      },
+      "prediction_file": "2026-27/gw13.csv",
+      "rescheduled": false,
+      "made_before_kickoff": true,
+      "counted": true,
+      "running": {
+        "n": 30,
+        "model": {
+          "log_loss": 1.0323,
+          "brier": 0.6214,
+          "accuracy": 0.5
+        },
+        "market": {
+          "log_loss": 1.07,
+          "brier": 0.65,
+          "accuracy": 0.5
         }
       }
     }
